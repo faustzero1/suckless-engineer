@@ -8,6 +8,15 @@ a collection of agent skills for simple, maintainable software engineering
 - [ruthless-reviewer](./ruthless-reviewer) — correctness, security and adversarial code review
 - [indie-shipper](./indie-shipper) — testing, packaging and release engineering
 
+## workflow
+
+```mermaid
+flowchart LR
+    A("build") --> B("verify") --> C("ship")
+```
+
+engineering discipline, not just code generation
+
 ## philosophy
 
 correctness first, simplicity second
