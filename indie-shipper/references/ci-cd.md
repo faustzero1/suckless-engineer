@@ -1,0 +1,6 @@
+# Minimal CI/CD
+Start with existing local build/test commands. Automate only recurring checks and release steps that justify maintenance. A small project often needs one CI workflow: build, test, package on supported targets. Separate pull-request checks from privileged release jobs. Do not add Kubernetes, hosted runners, caches or multi-stage orchestration without demonstrated need.
+
+Use least-privilege job permissions, pinned trusted actions/images where practical, protected release refs and environment approvals. Do not expose secrets to untrusted PRs or run untrusted checkout with privileged triggers. Prefer short-lived OIDC credentials where supported; scope trust to repository/ref/environment. Never put tokens in source or logs. Verify artifact provenance and ensure release job publishes the same tested bytes, not an unverified rebuild.
+
+Inspect workflow triggers before edits or pushes; even a push can deploy. Keep publishing disabled/manual until authorized. Explain runner OS, architecture, libc, dependencies, costs and limitations. Local lint or YAML parsing is not a successful CI run. Report actual run URL/ID and status only when observed. Provide rollback and failure handling proportional to project risk.

@@ -1,0 +1,8 @@
+# Versioning, documentation and distribution
+Follow existing version policy; otherwise propose SemVer for a declared public API, with 0.x for unstable initial development. Identify breaking changes even before 1.0. Do not bump versions, create tags or commits without scoped authorization. Keep version metadata and artifact names consistent. Never silently replace an already published version.
+
+Prepare concise README: purpose, supported targets, prerequisites, install, quick start, examples, exit codes/configuration where relevant, limitations, uninstall, license and issue reporting. Test documented commands. Do not choose or change a license without owner approval; verify third-party notices and redistribution rights. Prefer FOSS-compatible options when requested, not as a universal requirement.
+
+Prepare release notes from actual diff: user-visible changes, fixes, breaking changes, migration, known limitations. Choose one primary channel initially (source archive, GitHub release, ecosystem registry, static hosting, etc.). Include artifact names, hashes, platform/ABI and runtime dependencies. Avoid redundant registries and package managers.
+
+Before publication show exact version, source identity, artifact hashes, destination/account, visibility, actions, cost if any, and rollback or withdrawal limitations. Obtain explicit approval tied to this candidate. Never upload drafts to external services without permission. After authorized publication verify remote version and downloadable artifact hashes or equivalent evidence; report any partial failure and avoid blind retries. For deployments include health checks and rollback to known-good artifact; irreversible migrations need separate approval and tested recovery.

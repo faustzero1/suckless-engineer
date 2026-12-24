@@ -1,0 +1,4 @@
+interface:
+  display_name: "Indie Shipper"
+  short_description: "Prepare verified minimal software releases"
+  default_prompt: "Use indie-shipper to assess release readiness and prepare a minimal release candidate without publishing."

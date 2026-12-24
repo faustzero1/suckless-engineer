@@ -1,0 +1,8 @@
+# Build and packaging
+Prefer source archive or single executable for a small CLI, native ecosystem package for libraries, static assets for static sites, and a simple process or OCI image for services when justified. Add package formats only for real users. Do not assume a container is needed.
+
+Record source identity, toolchain versions, target architecture/ABI, lockfiles, build flags and runtime dependencies. Use clean isolated directories, explicit inputs and existing lockfiles. Pin dependencies where ecosystem supports it. Avoid network access during build when feasible; request approval for downloads. Inspect scripts first. Do not modify the user's environment to make a build pass.
+
+Distinguish repeatable build instructions from bit-for-bit reproducibility. To claim reproducibility, build twice from equivalent clean inputs and compare hashes; explain nondeterminism and do not claim success if different. Normalize timestamps/order/paths only where supported, e.g. SOURCE_DATE_EPOCH. Record SHA-256 of final artifacts; checksums alone do not authenticate publisher identity. Sign only when appropriate and explicitly authorized.
+
+For Alpine targets verify actual musl/BusyBox/OpenRC behavior as relevant; inspect binary interpreter and runtime libraries, and run on the declared target. Cross-compilation alone is not runtime verification. POSIX scripts must avoid GNU-only flags unless documented. Verify install, help/version, normal use, failure exit codes, runtime dependencies and removal in a clean target. Inspect archive paths, permissions, symlinks and accidental secrets before distribution. Keep build outputs out of source unless convention requires them.
