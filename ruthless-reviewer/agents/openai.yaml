@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ruthless Reviewer"
+  short_description: "Adversarial evidence-driven software review"
+  default_prompt: "Review the supplied software read-only and report prioritized findings with evidence."

@@ -1,0 +1,9 @@
+# Review matrix
+Use only applicable checks; trace actual paths rather than mechanically listing risks.
+- Correctness: invariants, input domains, empty/malformed/large values, overflow, encoding, ordering, duplicate data, parsing ambiguity, exit codes, partial I/O, error propagation, cleanup, ownership, API contracts and backward compatibility.
+- Reliability: timeouts, bounded retries, cancellation, idempotency, atomic writes, crash recovery, resource limits, concurrency, races, deadlocks, shutdown, data loss and rollback.
+- Performance: identify hot paths and input size; distinguish asymptotic reasoning from measurements. Check repeated I/O, unbounded buffers, allocations and contention. Require representative benchmarks before claiming a speedup or regression; include baseline and environment.
+- Portability: verify target OS, architecture, compiler, libc and utility flags. For Alpine check musl, BusyBox ash, apk, OpenRC and doas assumptions; do not assume GNU utilities, Bash, glibc or systemd. For C inspect UB, integer conversions and ownership; for Rust inspect unsafe, panic paths and FFI; for shell inspect quoting, globbing, exit status and temporary files.
+- Architecture: identify concrete coupling, unnecessary layers, operational burden and migration risks. Do not demand rewrites or fewer dependencies merely for aesthetics. Prefer smallest remedy preserving contracts.
+- Interfaces: CLI flags, stdout/stderr separation, exit status, machine-readable stability, terminal control characters, accessible interaction, error clarity and backward compatibility. A CLI is a UI.
+- Tests: inspect assertions, fixture realism, negative paths, boundary values, failure injection, deterministic behavior and regression coverage. Distinguish mocked behavior from integration and real target verification.
