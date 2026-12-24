@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="132" viewBox="0 0 800 132">
+  <g fill="#161b22" stroke="#30363d" stroke-width="1.5">
+    <rect x="1" y="1" width="240" height="130" rx="10"/>
+    <rect x="280" y="1" width="240" height="130" rx="10"/>
+    <rect x="559" y="1" width="240" height="130" rx="10"/>
+  </g>
+  <g fill="none" stroke="#e6edf3" stroke-width="2"
+     stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(109 20)">
+      <path d="m14 6 4-4 4 4-4 4M14 6l-4-4-5 5 4 4L2 18l4 4 8-8 4 4 5-5-5-5"/>
+    </g>
+    <g transform="translate(388 20)">
+      <path d="M12 2 22 6v7c0 6-10 10-10 10S2 19 2 13V6Z"/>
+      <path d="m7 12 3 3 7-7"/>
+    </g>
+    <g transform="translate(667 20)">
+      <path d="m12 2 10 6v10l-10 6-10-6V8Z"/>
+      <path d="m2 8 10 6 10-6M12 14v10M7 5l10 6"/>
+    </g>
+    <path stroke="#8b949e" d="M249 66h22m-6-6 6 6-6 6"/>
+    <path stroke="#8b949e" d="M528 66h22m-6-6 6 6-6 6"/>
+  </g>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <g fill="#e6edf3" font-size="19" font-weight="600">
+      <text x="121" y="76">build</text>
+      <text x="400" y="76">verify</text>
+      <text x="679" y="76">ship</text>
+    </g>
+    <g fill="#8b949e" font-size="14">
+      <text x="121" y="101">suckless-engineer</text>
+      <text x="400" y="101">ruthless-reviewer</text>
+      <text x="679" y="101">indie-shipper</text>
+    </g>
+  </g>
+</svg>
