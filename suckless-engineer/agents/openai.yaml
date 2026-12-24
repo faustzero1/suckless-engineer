@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suckless Engineer"
+  short_description: "Pragmatic Unix-first software engineering"
+  default_prompt: "Design or implement the simplest correct solution within the authorized scope."

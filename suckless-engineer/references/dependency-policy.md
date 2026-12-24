@@ -1,0 +1,5 @@
+# Dependency policy
+
+Before proposing a new direct dependency, check existing dependencies, standard library capabilities, and the cost of safe local implementation. Compare functionality, maintenance, security history, license compatibility, transitive dependencies, target support, build/runtime footprint, and replacement cost. Do not invent metrics or claim a package is maintained without evidence.
+
+Request approval with package name, purpose, alternatives, risks, and expected manifest/lockfile changes. Never install first and ask later. Prefer maintained, established libraries for cryptography, authentication, protocol parsing, and other specialized security-sensitive work. Avoid remote install scripts and unreviewed executable downloads. Use appropriate lockfiles or pinned versions, integrity verification, and reproducible build procedures where supported. Remove dependencies only after checking actual consumers and running relevant tests; seek approval if removal breaks compatibility.
