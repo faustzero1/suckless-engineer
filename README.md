@@ -12,8 +12,7 @@ a collection of agent skills for simple, maintainable software engineering
 
 ```mermaid
 flowchart LR
-    A["build<br/>suckless-engineer"] --> B["verify<br/>ruthless-reviewer"]
-    B --> C["ship<br/>indie-shipper"]
+    A("build") --> B("verify") --> C("ship")
 ```
 
 engineering discipline, not just code generation
